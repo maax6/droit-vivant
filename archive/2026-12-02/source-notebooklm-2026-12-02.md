@@ -1,0 +1,53 @@
+# Source NotebookLM — Le Sénat s'apprête à enquêter sur les cyberattaques (2 décembre 2026)
+
+## Le contexte : une annonce, pas encore un acte
+
+Le 30 novembre 2026, Public Sénat a rapporté que le Sénat « s'apprête à lancer » une commission d'enquête sur les cyberattaques et les fuites de données. L'initiative vient de la sénatrice de l'Orne Nathalie Goulet, du groupe Union centriste et indépendants, qui l'inscrit grâce au droit de tirage annuel de son groupe. Selon l'article, les travaux débuteraient avant la fin de 2026, dureraient six mois, et le rapport serait attendu en avril ou mai 2027. Il faut être précis sur le statut : à la date du 2 décembre 2026, nous n'avons pas trouvé de texte officiel constatant la création de la commission ni la liste de ses membres. Il s'agit donc d'une annonce de presse sur un dossier parlementaire, pas d'une décision acquise. Le point de départ officiel est la proposition de résolution n° 595 du Sénat, déposée le 5 mai 2026 par Nathalie Goulet et plusieurs collègues (49 signataires au total selon la page du Sénat). Elle porte le titre « Création d'une commission d'enquête sur les cyberattaques » ; son article unique précise l'intitulé : commission d'enquête sur les cyberattaques et les fuites de données portant atteinte à la souveraineté numérique de la France.
+
+Il ne faut pas la confondre avec une autre structure du Sénat : la « commission spéciale Cybersécurité », qui examine le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, c'est-à-dire la transposition de NIS2. Les deux sujets sont voisins, mais ce sont deux organes différents, avec des fonctions différentes : l'un légifère, l'autre enquête.
+
+## Ce qu'est une commission d'enquête parlementaire
+
+La Constitution, en son article 51-2, prévoit que des commissions d'enquête peuvent être créées au sein de chaque assemblée pour recueillir des éléments d'information. Leur régime détaillé figure à l'article 6 de l'ordonnance n° 58-1100 du 17 novembre 1958 relative au fonctionnement des assemblées parlementaires, complété par le règlement du Sénat. Plusieurs règles méritent d'être connues d'un technicien, car elles donnent à cet organe une puissance que n'ont ni un rapport ministériel ni une mission d'information.
+
+Première règle : la durée. Selon l'ordonnance, la mission prend fin au dépôt du rapport et au plus tard six mois après l'adoption de la résolution qui l'a créée ; le vade-mecum du Sénat précise que, pour les commissions créées par droit de tirage, le délai court à partir de la nomination des membres en séance publique. Une commission ne peut être reconstituée avec le même objet avant douze mois.
+
+Deuxième règle : les auditions. Les personnes convoquées sont entendues sous serment, sauf les mineurs de seize ans. Toute personne dont l'audition est jugée utile doit déférer à la convocation, au besoin par la voie d'un huissier ou de la force publique. Le refus de comparaître, de déposer ou de prêter serment est puni de deux ans d'emprisonnement et de 7 500 € d'amende ; le refus de communiquer des documents est sanctionné dans les mêmes termes. En cas de faux témoignage, les articles 434-13 à 434-15 du code pénal s'appliquent.
+
+Troisième règle : l'accès aux pièces. Les rapporteurs peuvent se faire communiquer tous documents de service, à l'exception de ceux couverts par le secret de la défense nationale, des affaires étrangères ou de la sécurité de l'État, et dans le respect de la séparation des pouvoirs. Ils peuvent aussi procéder à des contrôles sur pièces et sur place.
+
+Quatrième règle : le secret. La commission peut décider de tenir des auditions à huis clos. Les membres sont tenus au secret des travaux non publics, et la divulgation d'informations sur des travaux non publics est punie pendant vingt-cinq ans, sauf si le rapport final les a rendues publiques.
+
+## Ce que la proposition de résolution demande
+
+Selon le texte déposé, la commission serait composée de vingt et un membres et chargée de six missions : établir un bilan exhaustif des cyberattaques et fuites de données des trois dernières années ; évaluer les capacités de détection, de réponse et de remédiation de l'ANSSI et du CERT-FR, ainsi que l'adéquation de leurs moyens ; apprécier la dépendance de l'État et des opérateurs stratégiques à des prestataires extra-européens et formuler des recommandations ; examiner la transposition des directives NIS2, CER et DORA ; proposer des évolutions législatives, réglementaires et budgétaires ; et dresser un état des lieux des victimes d'usurpation d'identité. Dans l'article de Public Sénat du 30 novembre, la sénatrice dénonce des « problèmes manifestes de priorisation et d'organisation du cyber dans les ministères » et cite notamment l'hébergement du Health Data Hub par Microsoft comme exemple de dépendance.
+
+## Les chiffres : ce qu'ils sont et ce qu'ils ne sont pas
+
+L'exposé des motifs de la proposition avance des chiffres impressionnants : la France serait « le deuxième pays le plus piraté au monde » et le premier en Europe ; les notifications de violations à la CNIL auraient augmenté de 20,6 % entre 2024 et 2025 ; 43 millions de dossiers seraient concernés par la fuite de France Travail ; 33 millions de Français par celle de tiers payants de santé ; un coût de 110 milliards d'euros pour l'économie ; et une liste d'incidents datés d'avril 2026, parmi lesquels l'ANTS, ÉduConnect, des agences régionales de santé et EDF. Ces données sont celles des auteurs du texte, dans un document politique. Elles ne constituent pas des constatations juridictionnelles ni des conclusions d'une autorité de contrôle, et plusieurs reposent sur des revendications d'attaquants ou des articles de presse. C'est précisément l'un des rôles possibles d'une commission d'enquête : confronter ces affirmations aux faits, par des auditions et des pièces. Mais à ce jour, rien n'est établi par elle.
+
+## Lien avec le droit en vigueur et en préparation
+
+La directive (UE) 2022/2555, dite NIS2, impose aux entités essentielles et importantes des mesures de gestion des risques et une notification d'incident en trois temps (alerte sous 24 heures, notification sous 72 heures, rapport final sous un mois). Sa transposition française, attendue depuis l'échéance du 17 octobre 2024, a franchi une étape à l'Assemblée nationale le 17 novembre 2026 (adoption en première lecture, déjà couverte dans ce dépôt) ; une commission mixte paritaire reste à réunir et le texte n'est pas encore une loi. La commission d'enquête interviendrait donc en parallèle d'un texte en cours de navette, ce qui pourrait nourrir le débat sur le chiffrement, la souveraineté des prestataires ou les moyens de l'ANSSI. Sur le plan du droit des données, le RGPD impose déjà la sécurité du traitement (article 32) et la notification des violations (articles 33 et 34), avec des sanctions que la CNIL a prononcées à plusieurs reprises, comme l'ont montré d'autres modules de ce dépôt.
+
+## Enjeux et zones d'incertitude
+
+Trois enjeux se dégagent. Le premier est la souveraineté : le débat sur la dépendance à des prestataires non européens, notamment pour des données de santé, est politique autant que juridique. Le deuxième est la responsabilité : savoir si les défaillances relèvent des moyens, de l'organisation ou du droit applicable. Le troisième est le calendrier : une commission qui commence fin 2026 pour six mois rendrait son rapport au printemps 2027, c'est-à-dire potentiellement après l'adoption de la loi de transposition, ce qui limite sa capacité à l'influencer directement. Enfin, restent des incertitudes de fait : la composition, la présidence, le rapporteur et le programme d'auditions ne sont pas connus à la date de rédaction.
+
+## Références
+
+Constitution du 4 octobre 1958, article 51-2 ; ordonnance n° 58-1100 du 17 novembre 1958, article 6 ; proposition de résolution du Sénat n° 595 (2025-2026), déposée le 5 mai 2026 ; directive (UE) 2022/2555 ; Public Sénat, 30 novembre 2026 ; vade-mecum du Sénat sur les commissions d'enquête (juin 2023).
+
+## Angles de lecture pour NotebookLM (à coller dans « Personnaliser » de l'Audio Overview)
+
+Choisis l'angle qui correspond à ce que tu veux creuser ; chacun peut être collé tel quel dans le champ de personnalisation.
+
+**Angle 1 — Audit offensif : ce que la commission pourrait demander de prouver.** Concentre-toi sur les points de contrôle techniques que des auditions sous serment feraient surgir : détection d'intrusion, durée de dwell time, journalisation, segmentation, gestion des accès des prestataires, authentification multifacteur. Pour chaque point, indique quelle preuve un auditeur pourrait réclamer et quelle faille typique les incidents cités laissent supposer, sans présenter les revendications d'attaquants comme des faits établis.
+
+**Angle 2 — Architecture et dépendances techniques.** Décris l'architecture type d'un système d'information public exposé aux attaques décrites : portails d'identité, API d'échange de données, hébergement cloud, éditeurs tiers. Explique où se situent les dépendances extra-européennes, ce que mesurerait concrètement une évaluation de dépendance, et comment une exigence de souveraineté se traduit en choix d'hébergement et de chiffrement.
+
+**Angle 3 — Comparaison avec les régimes déjà traités dans le dépôt.** Compare la commission d'enquête, instrument de contrôle politique, avec les régimes de sanction ou de transposition déjà couverts dans Droit Vivant : NIS2 et la loi Résilience (module du 17 novembre), le RGPD et les sanctions de la CNIL sur la sécurité (module du 4 septembre), le Cyber Resilience Act (module du 25 août). Montre que le point d'imputation et la nature de la sanction changent : politique, administrative, pénale.
+
+**Angle 4 — Veille réglementaire automatisée.** Propose une méthode pour suivre ce dossier sans le relire à la main : dossier législatif du Sénat, comptes rendus de commissions, calendrier des auditions, vidéos et rapports publiés, dépôts du rapport, ainsi que l'avancement de la CMP sur la loi Résilience. Précise la granularité utile, les mots-clés de filtrage et les déclencheurs d'alerte : création officielle, composition, première audition de l'ANSSI, dépôt du rapport.
+
+**Angle 5 — Prospective contentieuse et réglementaire.** Projette les suites possibles : refus de comparaître ou de communiquer, tension entre secret de la défense nationale et accès aux pièces, usage du rapport dans de futurs textes ou contentieux, articulation avec les poursuites judiciaires éventuelles sur les mêmes faits. Interroge ce que le rapport d'avril ou mai 2027 pourrait changer, en tenant compte du fait qu'il pourrait arriver après la loi de transposition.
