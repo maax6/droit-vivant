@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat Control, J-4 : un juge ou un régulateur pour ordonner le scan de vos messages ?</title>
+<style>
+:root{--bg:#fff;--fg:#1c1c1e;--muted:#5c5c63;--border:#d6d6db;--tint:#f3f4f7;--tint2:#eef4f1;--tint3:#f6f2ea}
+@media (prefers-color-scheme:dark){:root{--bg:#16171a;--fg:#e8e8ea;--muted:#a0a0a8;--border:#3a3b40;--tint:#202226;--tint2:#1d2623;--tint3:#27231c}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px}
+.kicker{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 16px}
+h2{font-size:1.1rem;margin:0 0 8px}
+.principle,.why,.card{border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin-bottom:14px;background:var(--tint)}
+.why{background:var(--tint3)}
+.card.case{background:var(--tint2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.ref ul{margin:0;padding-left:18px}
+code{background:var(--bg);border:1px solid var(--border);border-radius:4px;padding:0 4px}
+dt{font-weight:600;margin-top:8px}dd{margin:0 0 4px 0;color:var(--muted)}
+footer{color:var(--muted);font-size:.85rem;margin-top:18px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">Droit Vivant · Droit du numérique / libertés · 4 décembre 2026</div>
+<h1>Chat Control, J-4 : un juge ou un régulateur pour ordonner le scan de vos messages ?</h1>
+<div class="principle"><strong>Principe-clé :</strong> en droit européen, une mesure qui porte atteinte à la vie privée et à la protection des données (Charte, art. 7 et 8) doit être prévue par la loi, nécessaire et proportionnée (art. 52, §1) ; la jurisprudence de la CJUE et de la CEDH insiste sur le contrôle préalable d'un juge ou d'une autorité indépendante et sur l'interdiction de la surveillance généralisée, et la CEDH a jugé en 2024 qu'affaiblir le chiffrement pour tous les utilisateurs est disproportionné (Podchasov c. Russie).</div>
+<div class="grid">
+<div class="card">
+<h2>Textes de référence</h2>
+<div class="ref"><ul>
+<li><code>Charte des droits fondamentaux, art. 7, 8 et 52 §1</code> : vie privée, protection des données, conditions des limitations</li>
+<li><code>Règlement (UE) 2026/1881</code> : régime provisoire de détection volontaire, en vigueur depuis le 31 juillet 2026 selon la presse spécialisée (échéance : 3 avril 2028)</li>
+<li><code>CEDH, Podchasov c. Russie, req. n° 33696/19, 13 février 2024</code> : l'obligation d'affaiblir le chiffrement de tous viole l'art. 8 CEDH</li>
+<li><code>CJUE, C-293/12 (Digital Rights Ireland, 2014) et C-511/18 (La Quadrature du Net, 2020)</code> : limites à la conservation et à l'analyse généralisées des communications</li>
+<li><code>Procédure 2022/0155(COD)</code> : proposition de règlement « CSAR », en trilogue</li>
+</ul></div>
+</div>
+<div class="card case">
+<h2>L'affaire</h2>
+<p>Un <b>septième trilogue</b> est provisoirement annoncé pour le <b>8 décembre 2026</b>, la présidence irlandaise visant un accord avant le <b>31 décembre</b>. Le <b>Coreper</b> devait examiner un mandat du Conseil le <b>2 décembre</b> ; nous n'avons trouvé <b>aucun résultat confirmé</b>. Un document de travail fuité (WK 16725/26, daté du 28 octobre), publié par des militants, indiquerait qu'une <b>autorité administrative indépendante, et non un juge</b>, pourrait ordonner des scans de services entiers jusqu'à <b>24 mois</b>, sans exclure le scan côté client. Le Conseil ne l'a pas confirmé. Le Parlement défend un scan limité aux <b>suspects</b>, sur <b>mandat judiciaire</b>. Le <b>1er décembre</b>, <b>594 chercheurs</b> de 34 pays ont publié une lettre ouverte contre le scan indiscriminé.</p>
+</div>
+</div>
+<div class="why">
+<h2>Pourquoi c'est important</h2>
+<p>Derrière le sigle, une question de principe : qui décide d'analyser des communications privées, et sur quelle cible (un suspect ou tout un service) ? Pour les chercheurs en sécurité, le point technique décisif est le scan côté client, qui analyse le message sur l'appareil avant chiffrement. <b>Rien n'est adopté</b> : le contenu du texte fuité reste à confirmer et les négociations sont en cours.</p>
+</div>
+<div class="card full">
+<h2>Mini-glossaire</h2>
+<dl class="glossary">
+<dt>Trilogue</dt><dd>Négociation informelle entre Commission, Conseil et Parlement pour s'accorder sur un texte commun.</dd>
+<dt>Coreper</dt><dd>Comité des représentants permanents des États membres : prépare les positions du Conseil de l'UE.</dd>
+<dt>Injonction de détection</dt><dd>Ordre imposé à un fournisseur de rechercher certains contenus dans son service.</dd>
+<dt>Scan côté client</dt><dd>Analyse du contenu sur l'appareil de l'utilisateur avant son chiffrement.</dd>
+</dl>
+</div>
+<footer>Source principale : <a href="https://eur-lex.europa.eu/eli/reg/2026/1881/oj">EUR-Lex — Règlement (UE) 2026/1881</a> · Contenu pédagogique ; ne constitue pas un conseil juridique personnalisé.</footer>
+</div>
+</body>
+</html>
