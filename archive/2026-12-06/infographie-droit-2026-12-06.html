@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'IA s'attaque aux maths du chiffrement : l'ANSSI répond et fixe 2030 comme cap</title>
+<style>
+:root{--bg:#fff;--fg:#1c1c1e;--muted:#5c5c63;--border:#d6d6db;--tint:#f3f4f7;--tint2:#eef4f1;--tint3:#f6f2ea}
+@media (prefers-color-scheme:dark){:root{--bg:#16171a;--fg:#e8e8ea;--muted:#a0a0a8;--border:#3a3b40;--tint:#202226;--tint2:#1d2623;--tint3:#27231c}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px}
+.kicker{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 16px}
+h2{font-size:1.1rem;margin:0 0 8px}
+.principle,.why,.card{border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin-bottom:14px;background:var(--tint)}
+.why{background:var(--tint3)}
+.card.case{background:var(--tint2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.ref ul{margin:0;padding-left:18px}
+code{background:var(--bg);border:1px solid var(--border);border-radius:4px;padding:0 4px}
+dt{font-weight:600;margin-top:8px}dd{margin:0 0 4px 0;color:var(--muted)}
+footer{color:var(--muted);font-size:.85rem;margin-top:18px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">Droit Vivant · Droit du numérique / cyber · 6 décembre 2026</div>
+<h1>L'IA s'attaque aux maths du chiffrement : l'ANSSI répond et fixe 2030 comme cap</h1>
+<div class="principle"><strong>Principe-clé :</strong> le droit n'impose pas un algorithme précis, il impose des mesures de sécurité « appropriées » compte tenu de l'état des connaissances (RGPD, art. 32) et, pour les entités NIS2, des politiques sur l'usage de la cryptographie (directive 2022/2555, art. 21) : les avis de l'ANSSI, comme celui du 4 décembre 2026, servent de référence technique pour apprécier ce qui est « approprié », sans être eux-mêmes une obligation légale générale.</div>
+<div class="grid">
+<div class="card">
+<h2>Textes de référence</h2>
+<div class="ref"><ul>
+<li><code>RGPD, art. 32</code> : mesures techniques et organisationnelles appropriées, tenant compte de l'état des connaissances, y compris le chiffrement</li>
+<li><code>Directive (UE) 2022/2555 (NIS2), art. 21</code> : mesures de gestion des risques, dont des politiques sur la cryptographie et le chiffrement</li>
+<li><code>Avis de l'ANSSI du 4 décembre 2026</code> : hybridation, crypto-agilité, calendrier 2027 / 2028 / 2030</li>
+<li><code>Communiqué du ministère de l'Économie du 4 décembre 2026 (n° 1286)</code> : 200 M€ France 2030 supplémentaires pour la cybersécurité</li>
+</ul></div>
+</div>
+<div class="card case">
+<h2>L'affaire</h2>
+<p>Le <b>1er décembre 2026</b>, Anthropic a publié quatre articles sur la cryptographie fondée sur les réseaux euclidiens, qui sous-tend les standards post-quantiques du NIST. Le <b>4 décembre</b>, l'<b>ANSSI</b> a répondu par un avis : l'attaque théorique décrite n'a <b>pas d'implication pratique immédiate</b> et n'améliore pas les meilleures attaques connues sur les paramètres standardisés, mais l'agence juge probable que certains mécanismes actuels perdent en sécurité (ordinateur quantique, IA, travaux académiques). Elle maintient l'<b>hybridation</b>, insiste sur la <b>crypto-agilité</b> et le calendrier : exigences de qualification à partir de <b>fin 2027</b> (produits les plus critiques), <b>2028</b> (les autres), migration des systèmes sensibles d'ici <b>fin 2030</b>. Le même jour, le gouvernement annonçait <b>200 M€</b> dont <b>130 M€</b> pour l'IA appliquée à la cybersécurité.</p>
+</div>
+</div>
+<div class="why">
+<h2>Pourquoi c'est important</h2>
+<p>Pour un auditeur ou un RSSI, « état de l'art » devient un critère concret : inventaire des usages cryptographiques, capacité à changer d'algorithme sans tout reconstruire, plan de migration documenté. L'avis ne crée pas une échéance légale universelle au titre du RGPD, mais il pèse dans l'appréciation du caractère approprié des mesures et dans les exigences de qualification de l'ANSSI.</p>
+</div>
+<div class="card full">
+<h2>Mini-glossaire</h2>
+<dl class="glossary">
+<dt>Cryptographie post-quantique (PQC)</dt><dd>Algorithmes conçus pour résister à un futur ordinateur quantique.</dd>
+<dt>Hybridation</dt><dd>Combiner un mécanisme classique éprouvé et un mécanisme post-quantique, pour que la sécurité ne repose pas sur une seule famille de problèmes.</dd>
+<dt>Crypto-agilité</dt><dd>Capacité à remplacer un mécanisme cryptographique pendant la durée de vie d'un système.</dd>
+<dt>Réseaux euclidiens (lattices)</dt><dd>Famille de problèmes mathématiques sur laquelle reposent ML-KEM, ML-DSA et FN-DSA.</dd>
+</dl>
+</div>
+<footer>Source principale : <a href="https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/">ANSSI — Avis du 4 décembre 2026</a> · Contenu pédagogique ; ne constitue pas un conseil juridique personnalisé.</footer>
+</div>
+</body>
+</html>
