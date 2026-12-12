@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Droit Vivant — La CNIL met le fisc en demeure</title>
+<style>
+:root{--bg:#fafafa;--fg:#1c1c1e;--muted:#555;--border:#d4d4d8;--card:#ffffff;--tint:#eef2f7;--tint2:#f4f1ea}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--fg:#ececee;--muted:#a1a1aa;--border:#3a3a40;--card:#1c1c20;--tint:#1d242d;--tint2:#26231d}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px}
+.kicker{color:var(--muted);font-size:.85rem;margin-bottom:8px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 16px}
+h2{font-size:1.1rem;margin:0 0 8px}
+.principle,.why,.card{border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin:14px 0;background:var(--card)}
+.principle{background:var(--tint)}
+.why{background:var(--tint2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.grid .card{margin:0}
+ul{margin:0;padding-left:20px}
+code{background:var(--tint);padding:1px 5px;border-radius:4px;font-size:.9em}
+dt{font-weight:600;margin-top:8px}
+dd{margin:2px 0 0 0;color:var(--muted)}
+footer{margin-top:20px;color:var(--muted);font-size:.85rem}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">Droit Vivant · Données personnelles / cyber · 12 décembre 2026</div>
+<h1>Fisc piraté : la CNIL donne six mois à la DGFiP — plus d'un million de contribuables concernés, et un simple code par e-mail ne comptait pas comme double authentification</h1>
+
+<div class="principle"><strong>Principe-clé :</strong> l'obligation de sécurité de l'article 32 du RGPD s'applique aussi à l'État ; quand elle n'est pas respectée, la CNIL peut d'abord mettre en demeure — ce n'est pas une sanction — et ne saisit la formation restreinte que si le responsable de traitement ne se conforme pas dans le délai fixé.</div>
+
+<div class="grid">
+<div class="card">
+<h2>Textes de référence</h2>
+<div class="ref"><ul>
+<li>RGPD, <code>art. 32</code> : mesures de sécurité adaptées au risque</li>
+<li>RGPD, <code>art. 5, § 1, e)</code> : limitation de la durée de conservation</li>
+<li>Loi n° 78-17 du 6 janvier 1978, <code>art. 20</code> : mise en demeure, saisine de la formation restreinte, mesures correctrices</li>
+<li>CNIL, décision <code>MED-2026-199</code> du 26 novembre 2026</li>
+<li>CNIL, délibération <code>MEDP-2026-001</code> du 3 décembre 2026 : publicité de la mise en demeure</li>
+</ul></div>
+</div>
+<div class="card case">
+<h2>L'affaire</h2>
+<p>Deux violations de données à l'été 2026 : l'application <b>« e-contacts »</b> (via le portail ADER) et le serveur <b>SPDC</b> des données cadastrales. La CNIL évoque les données fiscales et cadastrales de <b>plus d'un million</b> de particuliers et de professionnels.</p>
+<p>Elle relève notamment : accès distant <b>sans authentification multifacteur</b>, usage d'<b>ordinateurs personnels</b>, <b>habilitations trop larges</b>, données non cloisonnées, journalisation et alertes insuffisantes, et <b>aucune purge depuis 2016</b> pour e-contacts.</p>
+<p>Décision du 26 novembre, rendue publique le <b>10 décembre 2026</b> : <b>six mois</b> pour se conformer, puis contrôle de la CNIL.</p>
+</div>
+</div>
+
+<div class="why">
+<h2>Pourquoi c'est important</h2>
+<p>La liste des manquements ressemble à une check-list d'audit que n'importe quelle organisation peut rejouer : MFA réelle sur les accès distants, interdiction des postes non administrés, habilitations confrontées à l'usage, journalisation avec alertes, durées de conservation appliquées. Et le dossier rappelle qu'une mise en demeure n'est pas une amende : la suite dépend de la mise en conformité dans les six mois. Rien ne dit, à ce stade, que le ministère ne s'y conformera pas.</p>
+</div>
+
+<div class="card full">
+<h2>Mini-glossaire</h2>
+<dl class="glossary">
+<dt>Mise en demeure</dt><dd>Injonction de se mettre en conformité dans un délai donné ; ce n'est pas une sanction.</dd>
+<dt>Formation restreinte</dt><dd>Organe de la CNIL compétent pour prononcer les sanctions, saisi seulement si la mise en demeure n'est pas suivie d'effet.</dd>
+<dt>Authentification multifacteur (MFA)</dt><dd>Preuve d'identité combinant plusieurs facteurs distincts ; selon la CNIL, un code envoyé par e-mail ne suffit pas pour le SPDC.</dd>
+<dt>Habilitation</dt><dd>Droit d'accès accordé à un agent ; il doit se limiter à ce que ses missions exigent.</dd>
+</dl>
+</div>
+
+<footer>
+Source principale : <a href="https://cnil.fr/fr/mise-en-demeure-dgfip">CNIL — la CNIL met en demeure la DGFIP (10 décembre 2026)</a>. Contenu pédagogique ; ne constitue pas un conseil juridique personnalisé.
+</footer>
+</div>
+</body>
+</html>
