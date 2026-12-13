@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trois ministères visés en une semaine : ce que la loi impose à l'État après une cyberattaque</title>
+<style>
+:root{--bg:#fafafa;--fg:#1b1b1f;--muted:#5a5a63;--border:#d6d6dc;--card:#ffffff;--tint:#eef1f6;--tint2:#f4f1ea}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--fg:#ececf0;--muted:#a0a0aa;--border:#33333a;--card:#1c1c21;--tint:#1f2430;--tint2:#26231c}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px 40px}
+.kicker{color:var(--muted);font-size:.85rem;margin-bottom:8px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 16px}
+h2{font-size:1.05rem;margin:0 0 8px}
+.principle,.why,.card{border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin:12px 0}
+.principle{background:var(--tint)}
+.why{background:var(--tint2)}
+.card{background:var(--card)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.grid .card{margin:0}
+.ref ul{margin:0;padding-left:18px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;background:var(--tint);padding:1px 4px;border-radius:4px}
+dt{font-weight:600;margin-top:8px}
+dd{margin:2px 0 0 0;color:var(--muted)}
+footer{margin-top:24px;color:var(--muted);font-size:.85rem}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">Droit Vivant · Cyber · 13 décembre 2026</div>
+<h1>Trois ministères visés en une semaine : ce que la loi impose à l'État après une cyberattaque</h1>
+
+<div class="principle"><strong>Principe-clé :</strong> entrer ou rester sans droit dans un système informatique est un délit pénal (art. 323-1 du code pénal), et une organisation dont des données personnelles sont touchées doit documenter l'incident, notifier la CNIL sous 72 heures en cas de risque pour les personnes, puis informer celles-ci si le risque est élevé (RGPD, art. 33 et 34) — l'État n'y échappe pas.</div>
+
+<div class="grid">
+<div class="card">
+<h2>Textes de référence</h2>
+<div class="ref"><ul>
+<li>Code pénal, <code>art. 323-1</code> : accès ou maintien frauduleux dans un STAD, peines aggravées en cas d'altération ou de données personnelles de l'État</li>
+<li>RGPD, <code>art. 33</code> : notification à l'autorité de contrôle sous 72 h en cas de risque</li>
+<li>RGPD, <code>art. 34</code> : information des personnes si le risque est élevé</li>
+<li>Loi Informatique et Libertés, <code>n° 78-17 du 6 janvier 1978</code> : pouvoirs de la CNIL (mise en demeure, art. 20)</li>
+</ul></div>
+</div>
+<div class="card case">
+<h2>L'affaire</h2>
+<p>Le <b>6 décembre 2026</b>, une attaque est détectée sur une <b>plateforme mutualisée</b> des ministères du <b>Travail et de la Santé</b> (cellule de crise, appui de l'<b>ANSSI</b>, selon la presse spécialisée). Dans la <b>nuit du 9 au 10 décembre</b>, un acteur malveillant exploite « une récente <b>faille critique</b> liée à un applicatif Microsoft » pour accéder au système de la <b>direction générale du Trésor</b> ; Bercy le confirme le <b>12 décembre</b> (communiqué n° 1323) et met des services <b>hors ligne par précaution</b>. Aucun vol de données n'est établi à ce jour et aucune revendication n'a été publiée.</p>
+</div>
+</div>
+
+<div class="why">
+<h2>Pourquoi c'est important</h2>
+<p>Ces incidents arrivent trois jours après l'accord parlementaire sur la loi « Résilience » (NIS2) et deux jours après la mise en demeure publique de la DGFiP par la CNIL : l'État est à la fois victime, responsable de traitement et régulateur de la cybersécurité des autres. Le communiqué de Bercy ne dit rien des données, d'une plainte ou d'une notification à la CNIL : ce sont les prochaines informations à surveiller. Rien n'est établi sur une faute de qui que ce soit.</p>
+</div>
+
+<div class="card full">
+<h2>Mini-glossaire</h2>
+<dl class="glossary">
+<dt>STAD</dt><dd>Système de traitement automatisé de données : la notion du code pénal qui couvre serveurs, réseaux et applications.</dd>
+<dt>Violation de données</dt><dd>Destruction, perte, altération, divulgation ou accès non autorisé à des données personnelles.</dd>
+<dt>Faille critique (CVE)</dt><dd>Vulnérabilité de sécurité jugée grave et référencée dans un catalogue public ; ici, ni le produit ni le numéro ne sont précisés.</dd>
+<dt>ANSSI / CERT-FR</dt><dd>Agence nationale de la sécurité des systèmes d'information et son centre de veille et d'alerte.</dd>
+</dl>
+</div>
+
+<footer>
+Source principale : <a href="https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/">Ministère de l'Économie, communiqué n° 1323</a>. Contenu pédagogique ; ne constitue pas un conseil juridique personnalisé.
+</footer>
+</div>
+</body>
+</html>
