@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Votre IA a-t-elle retenu vos données ? La CNIL et l'ANSSI publient l'outil pour le vérifier</title>
+<style>
+:root{color-scheme:light dark;--bg:#fafafa;--fg:#1c1c1e;--card:#f0f1f3;--border:#d0d3d8;--tint:#e9eef6;--muted:#555}
+@media (prefers-color-scheme:dark){:root{--bg:#16181b;--fg:#e8e9eb;--card:#1f2226;--border:#3a3e44;--tint:#1d2633;--muted:#a0a4aa}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px}
+.kicker{font-size:.85rem;color:var(--muted);margin-bottom:8px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 16px}
+h2{font-size:1.05rem;margin:0 0 8px}
+.principle,.why,.card{border:1px solid var(--border);border-radius:8px;padding:14px 16px;background:var(--card)}
+.principle{background:var(--tint);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:16px}
+.case{background:var(--tint)}
+.why{margin-bottom:16px}
+.full{margin-bottom:16px}
+.ref ul{margin:0;padding-left:18px}
+code{font-family:ui-monospace,monospace;font-size:.9em}
+dt{font-weight:600;margin-top:8px}dd{margin:0 0 4px}
+footer{font-size:.85rem;color:var(--muted)}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">Droit Vivant · IA / RGPD / cyber · 20 décembre 2026</div>
+<h1>Votre IA a-t-elle retenu vos données ? La CNIL et l'ANSSI publient l'outil pour le vérifier</h1>
+
+<div class="principle"><strong>Principe-clé :</strong> un modèle d'IA entraîné sur des données personnelles ne peut pas être présumé anonyme ; pour échapper au RGPD, son responsable doit le démontrer, et un test d'extraction négatif aide à le documenter sans jamais l'établir à lui seul.</div>
+
+<div class="grid">
+<div class="card">
+<h2>Textes de référence</h2>
+<div class="ref"><ul>
+<li>RGPD <code>art. 4, 1)</code> : définition de la donnée personnelle ; <code>considérant 26</code> : anonymisation</li>
+<li>RGPD <code>art. 5, § 2</code> : responsabilité (« accountability ») ; <code>art. 25</code> : protection dès la conception</li>
+<li>RGPD <code>art. 32</code> : sécurité du traitement ; <code>art. 35</code> : analyse d'impact</li>
+<li>Avis 28/2024 du CEPD (décembre 2024) sur les modèles d'IA</li>
+</ul></div>
+</div>
+<div class="card case">
+<h2>L'affaire</h2>
+<p>Le <b>8 décembre 2026</b>, la <b>CNIL</b>, <b>Inria</b>, le <b>PEReN</b> et l'<b>ANSSI</b> publient la première version de <b>PANAME</b>, une bibliothèque en source ouverte d'audit de la <b>mémorisation de données personnelles</b> par les modèles d'IA. L'audit suit <b>cinq étapes</b> (connexion, jeux de données, extraction, métriques, rapport), sur modèle local ou via API. Testée par une <b>trentaine d'industriels</b>. Limite annoncée : <b>un résultat négatif n'exclut pas tout risque de fuite</b>.</p>
+</div>
+</div>
+
+<div class="why">
+<h2>Pourquoi c'est important</h2>
+<p>Fournisseurs et déployeurs de modèles doivent pouvoir prouver leurs affirmations d'anonymat. PANAME standardise les tests ; il ne remplace ni l'analyse juridique ni la sécurité du modèle. Pour un auditeur offensif, c'est un cadre de référence public pour les attaques de confidentialité.</p>
+</div>
+
+<div class="card full">
+<h2>Mini-glossaire</h2>
+<dl class="glossary">
+<dt>Mémorisation</dt><dd>Fait qu'un modèle conserve des éléments de ses données d'entraînement et puisse les restituer.</dd>
+<dt>Inférence d'appartenance</dt><dd>Attaque cherchant à savoir si les données d'une personne ont servi à l'entraînement.</dd>
+<dt>Boîte noire / boîte blanche</dt><dd>Audit avec accès aux seules réponses du modèle, ou avec accès à ses paramètres.</dd>
+<dt>Anonymisation</dt><dd>Absence de moyens raisonnablement susceptibles de ré-identifier une personne (RGPD, cons. 26).</dd>
+</dl>
+</div>
+
+<footer>Source principale : <a href="https://cnil.fr/fr/paname">CNIL — PANAME (8 décembre 2026)</a>. Contenu pédagogique ; ne constitue pas un conseil juridique personnalisé.</footer>
+</div>
+</body>
+</html>
