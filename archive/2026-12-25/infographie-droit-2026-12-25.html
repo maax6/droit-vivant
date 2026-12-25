@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charlie Hebdo, L'Humanité, L'Express : un seul prestataire piraté, plus de 100 journaux touchés</title>
+<style>
+:root{--bg:#fff;--fg:#1c1c1c;--tint:#f5f5f4;--border:#d6d3d1}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--fg:#e8e8e8;--tint:#202020;--border:#3a3a3a}}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif;margin:0;padding:24px}
+.wrap{max-width:860px;margin:0 auto}
+.principle,.why,.card{border:1px solid var(--border);border-radius:8px;background:var(--tint);padding:16px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.grid .card{margin:0}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">Droit Vivant · Cyber et données personnelles · 25 décembre 2026</div>
+<h1>Charlie Hebdo, L'Humanité, L'Express : un seul prestataire piraté, plus de 100 journaux touchés</h1>
+
+<div class="principle"><strong>Principe-clé :</strong> chaque journal reste responsable de la sécurité des données de ses abonnés, même quand elles sont gérées par un logiciel tiers : il doit choisir un prestataire fiable (art. 28), exiger une sécurité adaptée au risque (art. 32), notifier la CNIL si possible sous 72 h (art. 33) et prévenir les abonnés si le risque est élevé (art. 34).</div>
+
+<div class="grid">
+<div class="card">
+<h2>Textes de référence</h2>
+<div class="ref"><ul>
+<li><code>RGPD art. 4, points 7 et 8</code> : responsable du traitement et sous-traitant</li>
+<li><code>RGPD art. 28</code> : garanties suffisantes et contrat avec le sous-traitant</li>
+<li><code>RGPD art. 32</code> : sécurité adaptée au risque (dont pseudonymisation et chiffrement)</li>
+<li><code>RGPD art. 33</code> : notification à la CNIL ; le sous-traitant avertit le responsable dans les meilleurs délais</li>
+<li><code>RGPD art. 34</code> : information des personnes si risque élevé</li>
+<li>CNIL, <code>délibération n° 2022-100 du 21 juillet 2022</code> : recommandation sur les mots de passe</li>
+<li>CJUE, <b>C-340/21</b>, 14 décembre 2023 ; <b>C-683/21</b>, 5 décembre 2023</li>
+</ul></div>
+</div>
+
+<div class="card case">
+<h2>L'affaire</h2>
+<p>Selon des communications relayées par la presse spécialisée, <b>Opper</b> (ex-TBS Group), éditeur de logiciels de gestion d'abonnements pour la presse, a subi une attaque sur son environnement « Mahalo » les <b>18 et 19 décembre 2026</b>.</p>
+<p>Dans son courriel du <b>21 décembre</b>, <b>Charlie Hebdo</b> indique que <b>noms, e-mails, adresses postales, téléphones et mots de passe</b> de ses abonnés ont été volés ; BIC et IBAN uniquement pour les prélèvements SEPA rejetés. Sa notification évoque <b>plus d'une centaine de publications</b> concernées ; <b>L'Humanité, L'Express, Pour la Science</b> et <b>Alternatives Économiques</b> ont aussi alerté leurs lecteurs.</p>
+<p>Opper dit avoir réinitialisé les mots de passe et demandé le renouvellement de clés de connecteurs de paiement. Le mode de stockage des mots de passe, le nombre de personnes touchées et d'éventuelles notifications à la CNIL <b>ne sont pas connus</b>. À ce stade, <b>aucun manquement n'est établi</b>.</p>
+</div>
+</div>
+
+<div class="why">
+<h2>Pourquoi c'est important</h2>
+<p><b>Un mot de passe volé sert ailleurs.</b> Beaucoup de gens le réutilisent : l'attaquant le teste sur d'autres services. Changez-le partout où vous l'avez réutilisé, et activez la double authentification.</p>
+<p><b>Le mode de stockage change tout.</b> Un mot de passe haché avec une fonction lente et salée est difficile à exploiter ; stocké en clair, il est immédiatement utilisable. La CNIL a sanctionné de 5 M€, le 12 novembre 2026, une société qui conservait des mots de passe clients en clair (SAN-2026-016).</p>
+<p><b>Cent journaux, cent responsables.</b> Chaque titre doit évaluer sa propre situation et, si nécessaire, notifier la CNIL ; le prestataire doit d'abord les avertir. Une faute n'est pas présumée : c'est le contexte (choix du prestataire, contrat, mesures) qui sera examiné.</p>
+</div>
+
+<div class="card full">
+<h2>Mini-glossaire</h2>
+<dl class="glossary">
+<dt>Sous-traitant</dt><dd>Organisme qui traite des données pour le compte du responsable et sur ses instructions (RGPD art. 4, point 8).</dd>
+<dt>Hachage salé</dt><dd>Transformation à sens unique d'un mot de passe, avec une valeur aléatoire (le sel) propre à chaque compte, pour compliquer le retour au mot de passe d'origine.</dd>
+<dt>Credential stuffing</dt><dd>Essai automatisé d'identifiants volés sur d'autres services, en pariant sur leur réutilisation.</dd>
+<dt>Notification de violation</dt><dd>Information de la CNIL par le responsable, si possible sous 72 h après en avoir pris connaissance, sauf risque improbable (art. 33).</dd>
+</dl>
+</div>
+
+<footer>Source principale : <a href="https://www.leto.legal/news/opper-cyberattaque-gestion-abonnements-presse-100-journaux-connecteurs-paiement-2026">Leto, 22 décembre 2026</a>. Contenu pédagogique ; ne constitue pas un conseil juridique personnalisé.</footer>
+</div>
+</body>
+</html>
