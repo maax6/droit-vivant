@@ -1,0 +1,49 @@
+# Amendes.gouv.fr : une fuite revendiquée, un ministère qui dit « aucune donnée personnelle »
+
+## Contexte
+
+Le 24 décembre 2026, la veille de Noël, le ministère de l'Intérieur a suspendu « à titre conservatoire » le paiement en ligne des contraventions sur le portail amendes.gouv.fr. Le déclencheur est une publication sur un forum cybercriminel : un pirate utilisant le pseudonyme Angel_Batista a mis en ligne une archive d'environ 6,3 Go qu'il présente comme extraite du portail. Le site spécialisé FrenchBreaches l'a analysée et en tire des chiffres que la presse reprend : 2 731 067 références d'amendes distinctes, pour des infractions datées du 15 mars 2005 au 19 décembre 2026, avec dates, montants, statuts et historiques de règlement, et 1 126 119 dossiers comportant un numéro de carte bancaire partiellement masqué, son type et sa date d'expiration. Aucun numéro complet n'a été repéré dans les champs examinés, et l'identité des contrevenants n'apparaîtrait pas directement.
+
+Il faut insister sur le statut de ces informations : ce sont des revendications d'un pirate, décrites par un site de veille. Ni le ministère, ni l'ANTAI, ni la CNIL n'ont confirmé la fuite ni son périmètre au moment de la rédaction. Le ministère a déclaré que les éléments ne permettent pas d'établir un accès non autorisé à son système et que « aucune donnée personnelle n'est concernée ». Il précise, selon la presse, que les données en cause sont hébergées chez le prestataire chargé du télépaiement pour l'ANTAI, dont le nom n'est pas public, et annonce un dépôt de plainte. Le 25 décembre, des déclarations du parquet de Paris rapportées via Le Monde indiqueraient qu'une enquête préliminaire a été ouverte le 24 et que l'ANSSI aurait confirmé la compromission. Ces éléments de seconde main doivent être lus avec prudence.
+
+## Les acteurs
+
+L'ANTAI, Agence nationale de traitement automatisé des infractions, a été créée par le décret n° 2011-348 du 29 mars 2011 ; c'est un établissement public sous tutelle du ministère de l'Intérieur, qui pilote les grandes chaînes de traitement des infractions : contrôle automatisé par radars et verbalisation électronique notamment. Le portail de paiement amendes.gouv.fr, lui, est présenté par la presse comme administré avec la DGFiP. Cette précision compte, car la CNIL a rendu publique le 10 décembre 2026 une mise en demeure du ministère de l'Action et des Comptes publics (décision MED-2026-199 du 26 novembre 2026) après deux violations de données survenues à l'été 2026 à la DGFiP. La CNIL y relève notamment l'absence d'authentification multifacteur sur deux portails, des durées de conservation non appliquées, des droits d'accès trop larges, un cloisonnement insuffisant et des lacunes de journalisation et d'alerte. Aucun lien n'est établi entre ce dossier et la fuite revendiquée sur amendes.gouv.fr, mais la proximité de dates nourrit naturellement la comparaison.
+
+## La question juridique : qu'est-ce qu'une donnée personnelle ?
+
+Le RGPD (règlement (UE) 2016/679) définit à l'article 4, point 1, la donnée à caractère personnel comme toute information se rapportant à une personne physique identifiée ou identifiable, directement ou indirectement. Le considérant 26 précise qu'une donnée pseudonymisée reste personnelle si elle peut être rattachée à une personne au moyen d'informations supplémentaires. Une référence d'amende n'est donc pas anodine : si quelqu'un, y compris le système d'information de l'administration, dispose d'une table de correspondance entre cette référence et un titulaire de véhicule, la référence est une donnée personnelle. Par ailleurs, la Cour de justice a jugé dans l'affaire C-439/19 (22 juin 2021) que les données relatives aux points de pénalité routière relèvent de l'article 10 RGPD, c'est-à-dire des données concernant les infractions, soumises à un régime renforcé. Une analyse juridique publiée par Leto rappelle ces points ; la qualification finale dépendra des faits, que seule une enquête établira.
+
+La question n'est pas théorique : l'affirmation « aucune donnée personnelle » est une position de communication qui doit être confrontée à la définition. Un numéro de carte partiellement masqué, associé à un type de carte, une date d'expiration et un historique de paiement, peut permettre à un attaquant de recouper d'autres sources. Et surtout, un jeu de références d'amendes réelles rend crédibles des SMS d'hameçonnage de type « votre amende est en retard » : c'est le risque pratique le plus immédiat, relevé par la presse et par Cybermalveillance.gouv.fr, qui rappelle que l'ANTAI n'envoie pas de relance par SMS.
+
+## Violation, notification, information
+
+Le RGPD définit à l'article 4, point 12, la violation de données comme une atteinte à la sécurité entraînant, de manière accidentelle ou illicite, la destruction, la perte, l'altération, la divulgation non autorisée ou l'accès non autorisé à des données personnelles. L'article 33 impose au responsable de traitement de notifier la CNIL dans les meilleurs délais et, si possible, dans les 72 heures, sauf si la violation n'est pas susceptible d'engendrer un risque pour les personnes. L'article 33, paragraphe 5, exige de documenter toute violation, même celles qui ne sont pas notifiées : le responsable doit pouvoir justifier pourquoi il a écarté la qualification. L'article 34 impose d'informer les personnes concernées lorsque le risque est élevé. Enfin, l'article 33, paragraphe 2, oblige le sous-traitant à alerter le responsable de traitement dans les meilleurs délais.
+
+Cette dernière règle est au cœur du dossier. Si les données sont chez un prestataire de télépaiement, trois questions distinctes se posent : le système du responsable (ANTAI, ministère) a-t-il été touché ; celui du prestataire l'a-t-il été ; et les données exfiltrées permettent-elles d'identifier quelqu'un ? L'article 28 impose au responsable de ne recourir qu'à des sous-traitants offrant des garanties suffisantes, et l'article 32 exige des mesures de sécurité adaptées au risque : chiffrement, cloisonnement, journalisation, minimisation et durée de conservation. Dans ce type d'affaire, la durée de conservation des transactions chez le prestataire est un point d'examen classique : des enregistrements remontant à 2005 interrogent, si leur authenticité est confirmée.
+
+## Enjeux et prospective
+
+Pour la CNIL, le dossier arrive après la mise en demeure de la DGFiP, assortie d'un délai de six mois, et alors que la loi n° 2026-1234 du 23 décembre 2026 (transposition de NIS2) vient d'être promulguée : elle prévoit, selon le commentaire consulté, une alerte à l'ANSSI sous 24 heures, mais ses décrets d'application restent à venir. Sur le plan pénal, l'enquête du parquet de Paris portera sur l'accès frauduleux à un système de traitement automatisé de données et sur l'éventuelle extraction frauduleuse de données. Sur le plan administratif, la CNIL pourrait être amenée à contrôler la sécurité du traitement et la gestion de l'incident, sans qu'aucune procédure ne soit annoncée à ce stade. À l'étranger, l'affaire illustre le risque systémique des prestataires mutualisés, thème déjà traité ici avec l'attaque contre Opper (module du 25 décembre) : un seul point faible, plusieurs responsables de traitement.
+
+## Références
+
+- Règlement (UE) 2016/679 (RGPD), art. 4, 28, 32, 33, 34, considérant 26 : eur-lex.europa.eu
+- CNIL, mise en demeure MED-2026-199 du 26 novembre 2026, publiée le 10 décembre 2026 : cnil.fr
+- Décret n° 2011-348 du 29 mars 2011 portant création de l'ANTAI
+- CJUE, 22 juin 2021, C-439/19 (données sur les points de pénalité, art. 10 RGPD)
+- Presse spécialisée : Leto, Le Monde Informatique, Clubic, FrenchBreaches (revendication non confirmée)
+
+## Angles de lecture pour NotebookLM (à coller dans « Personnaliser » de l'Audio Overview)
+
+Choisissez l'un des cinq angles ci-dessous selon ce que vous voulez approfondir ; chacun est rédigé pour être collé tel quel dans le champ de personnalisation.
+
+**Angle 1 — Audit offensif du portail de télépaiement.** Parle à un pentester : quels points de contrôle examiner sur un portail public adossé à un prestataire de paiement (authentification, séparation des environnements, API de consultation par référence, tokenisation des cartes, durées de conservation). Distingue ce que le texte établit des hypothèses non confirmées sur le chemin d'intrusion.
+
+**Angle 2 — Qualification de la donnée : pseudonyme ou anonyme ?** Concentre-toi sur l'article 4 et le considérant 26 du RGPD : pourquoi une référence d'amende ou une carte partiellement masquée peut rester une donnée personnelle, qui détient la clé de correspondance, et comment démontrer le contraire. Explique l'enjeu de la phrase « aucune donnée personnelle ».
+
+**Angle 3 — Chaîne de sous-traitance et responsabilités.** Analyse les rôles responsable de traitement, sous-traitant et sous-traitant ultérieur (art. 28, 32, 33 et 34), puis compare avec l'affaire Opper du 25 décembre : même schéma d'un prestataire mutualisé, mais côté administration. Liste les clauses contractuelles et les preuves à exiger d'un prestataire.
+
+**Angle 4 — Comparaison des régimes de sanction.** Compare ce qui attend l'administration (mise en demeure sans amende possible dans l'immédiat, comme pour la DGFiP, MED-2026-199) et ce qu'encourt un acteur privé (sanctions CNIL, par exemple SAN-2026-016), puis l'apport de la loi NIS2 du 23 décembre 2026. Souligne les limites propres aux organismes publics.
+
+**Angle 5 — Veille réglementaire automatisée.** Propose un pipeline de veille pour un consultant : sources à surveiller (CNIL, ANSSI, Légifrance, FrenchBreaches), signaux à extraire d'une revendication (volumétrie, champs, dates), règles de tri entre revendication non confirmée et fait établi, et alertes à déclencher quand le ministère, le parquet ou la CNIL confirment ou démentent.

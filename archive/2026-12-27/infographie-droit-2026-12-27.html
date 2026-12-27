@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amendes.gouv.fr fermé la veille de Noël : « aucune donnée personnelle », dit l'Intérieur</title>
+<style>
+:root{--bg:#fff;--fg:#1c1f24;--muted:#5a6270;--border:#d5d9e0;--tint:#f3f5f8;--tint2:#eef4ee;--tint3:#f7f1e8}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e6e9ee;--muted:#9aa3b0;--border:#333a45;--tint:#1c2027;--tint2:#1a2420;--tint3:#26221b}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px}
+.kicker{color:var(--muted);font-size:.85rem;margin-bottom:8px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 16px}
+h2{font-size:1.05rem;margin:0 0 8px}
+.principle,.why,.card{border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin:12px 0}
+.principle{background:var(--tint)}
+.why{background:var(--tint2)}
+.card{background:var(--tint)}
+.card.case{background:var(--tint3)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+code{font-size:.9em}
+dt{font-weight:600;margin-top:8px}dd{margin:0 0 4px}
+footer{color:var(--muted);font-size:.85rem;margin-top:20px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">Droit Vivant · RGPD / cyber · 27 décembre 2026</div>
+<h1>Amendes.gouv.fr fermé la veille de Noël : un pirate revendique 2,7 millions de PV, l'Intérieur répond « aucune donnée personnelle »</h1>
+<div class="principle"><strong>Principe-clé :</strong> une donnée est « personnelle » dès qu'une personne est identifiable, même indirectement ; une violation de sécurité qui touche de telles données doit être documentée, notifiée à la CNIL sous 72 h si elle présente un risque, et signalée aux personnes si le risque est élevé (RGPD, art. 33 et 34).</div>
+<div class="grid">
+<div class="card"><h2>Textes de référence</h2><div class="ref"><ul>
+<li><code>RGPD art. 4(1)</code> : donnée à caractère personnel ; <code>art. 4(12)</code> : violation de données</li>
+<li><code>RGPD art. 28</code> : sous-traitant ; <code>art. 32</code> : sécurité du traitement</li>
+<li><code>RGPD art. 33</code> : notification à la CNIL sous 72 h ; <code>art. 34</code> : information des personnes</li>
+<li>Décret n° 2011-348 du 29 mars 2011 : création de l'ANTAI</li>
+<li>CNIL, mise en demeure <code>MED-2026-199</code> du 26 novembre 2026 (ministère de l'Action et des Comptes publics, DGFiP), rendue publique le 10 décembre</li>
+</ul></div></div>
+<div class="card case"><h2>L'affaire</h2><p>Le <b>24 décembre 2026</b>, le ministère de l'Intérieur suspend « à titre conservatoire » le paiement en ligne des contraventions sur <b>amendes.gouv.fr</b>, après qu'un pirate a mis en ligne une archive présentée comme issue du portail. Selon le site FrenchBreaches : <b>2 731 067 références d'amendes</b> et <b>1 126 119 dossiers</b> avec un numéro de carte partiellement masqué. Le ministère affirme qu'« aucune donnée personnelle n'est concernée » ; le parquet de Paris aurait ouvert une enquête et l'<b>ANSSI</b> aurait confirmé une compromission (déclarations rapportées par la presse). Rien n'est établi à ce jour sur l'origine ni sur l'identité des personnes touchées.</p></div>
+</div>
+<div class="why"><h2>Pourquoi c'est important</h2><p>Tout se joue sur une question de qualification : un numéro de dossier ou de carte partiel est-il « personnel » ? Oui s'il peut être rattaché à quelqu'un avec d'autres informations. Pour un chercheur en sécurité, c'est aussi un cas d'école de chaîne de sous-traitance : les données seraient hébergées chez le prestataire de télépaiement de l'ANTAI. Et, côté usagers, des références réelles rendent les faux SMS de relance bien plus crédibles.</p></div>
+<div class="card full"><h2>Mini-glossaire</h2><dl class="glossary">
+<dt>ANTAI</dt><dd>Agence nationale de traitement automatisé des infractions, établissement public sous tutelle du ministère de l'Intérieur.</dd>
+<dt>Pseudonymisation</dt><dd>Remplacement d'un identifiant direct par un code : la donnée reste personnelle si une clé de correspondance existe.</dd>
+<dt>Responsable de traitement / sous-traitant</dt><dd>Le premier décide des finalités ; le second agit pour son compte et doit l'alerter « dans les meilleurs délais » d'une violation.</dd>
+<dt>Mise en demeure</dt><dd>Injonction de la CNIL de se mettre en conformité dans un délai, avant une éventuelle sanction.</dd>
+</dl></div>
+<footer>Source principale : <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">EUR-Lex — Règlement (UE) 2016/679 (RGPD)</a>. Contenu pédagogique ; ne constitue pas un conseil juridique personnalisé.</footer>
+</div>
+</body>
+</html>
