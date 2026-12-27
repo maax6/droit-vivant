@@ -54,7 +54,8 @@ export function privacyOptions(consent, origin = 'https://maxzer.fr') {
       maskAllInputs: true,
       maskInputFn: () => '[masqué]',
       maskTextSelector: '.ph-mask, [data-private]',
-      blockSelector: '.ph-no-capture, [data-analytics-private]',
+      // La recherche et les tags saisis sont aussi affichés hors du champ.
+      blockSelector: '.ph-no-capture, [data-analytics-private], #empty-q, #count',
       recordHeaders: false,
       recordBody: false,
       captureCanvas: { recordCanvas: false },
@@ -88,12 +89,39 @@ function privateException(exception, origin) {
   };
 }
 
+// Le SDK utilise l'adresse complète comme clé. Plusieurs recherches peuvent
+// donc produire des lots de points distincts pour une même page.
+function publicHeatmap(data, origin) {
+  const pages = {};
+  for (const [address, points] of Object.entries(data ?? {})) {
+    const url = publicUrl(address, origin);
+    if (!url || !Array.isArray(points)) continue;
+    const target = pages[url] ??= [];
+    for (const point of points) target.push(point);
+  }
+  return pages;
+}
+
+// Web Vitals inclut les URL de navigation et parfois celles de ressources
+// dans les détails d'attribution. Ne pas modifier les objets du SDK.
+function publicMetric(value, origin, key = '') {
+  if (typeof value === 'string' && (/(url|referrer|href|src)$/i.test(key) || /^https?:\/\//i.test(value))) {
+    return publicUrl(value, origin);
+  }
+  if (Array.isArray(value)) return value.map(item => publicMetric(item, origin, key));
+  if (!value || typeof value !== 'object') return value;
+  return Object.fromEntries(Object.entries(value).map(([field, item]) =>
+    [field, publicMetric(item, origin, field)]));
+}
+
 export function filterEvent(event, consent, origin = 'https://maxzer.fr') {
   if (event.event === '$snapshot') return consent.replay ? event : null;
   if (!consent.analytics) return null;
   const properties = { ...event.properties, $geoip_disable: true };
   for (const key of Object.keys(properties)) {
     if (/^(name|email|message|password|value|\$set|\$set_once|\$initial_utm_|utm_)/i.test(key)) delete properties[key];
+    else if (key === '$heatmap_data') properties[key] = publicHeatmap(properties[key], origin);
+    else if (key.startsWith('$web_vitals_') && key.endsWith('_event')) properties[key] = publicMetric(properties[key], origin);
     else if (/(url|referrer|href)$/i.test(key) && typeof properties[key] === 'string') properties[key] = publicUrl(properties[key], origin);
   }
   if (event.event === '$exception') {

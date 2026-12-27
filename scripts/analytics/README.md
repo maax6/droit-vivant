@@ -12,3 +12,20 @@ Après une modification, le reconstruire avec les `node_modules` du portfolio :
 
 `analytics.js` (quelques Ko) est chargé sur chaque page ; le SDK PostHog est dans un
 fichier séparé, téléchargé seulement après un choix positif.
+
+## Vérifier la confidentialité
+
+Depuis la racine du dépôt, lancer les tests sans réseau avant de reconstruire le bundle.
+
+    node --test scripts/analytics/privacy.test.mjs
+
+Les termes de recherche apparaissent dans le champ, le message sans résultat,
+le compteur de tags et les paramètres de l’URL. Le replay exclut les deux zones
+de texte. Les heatmaps regroupent les points par URL sans paramètres. Les
+mesures Web Vitals nettoient aussi les adresses imbriquées.
+
+Pour le contrôle navigateur, simuler le domaine du site et intercepter les
+requêtes PostHog. Tester une recherche depuis l’URL, une recherche sans résultat
+et un tag libre. Vérifier que les termes sont absents des clés de heatmap,
+des mesures Web Vitals et des snapshots décompressés, avec chaque combinaison
+de consentement. Sans choix ou après refus initial, le SDK doit rester absent.
