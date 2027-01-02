@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basware : quand votre logiciel de factures se fait pirater, qui doit prévenir la CNIL ? Le Figaro, Loxam et 6 500 clients dans la même chaîne</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--muted:#555;--border:#d0d0d0;--tint:#f4f6f8;--tint2:#eef3f0}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--fg:#e8e8e8;--muted:#a0a0a0;--border:#3a3d42;--tint:#1e2126;--tint2:#1b2420}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px}
+.kicker{color:var(--muted);font-size:14px}
+h1{font-size:28px;line-height:1.25;margin:8px 0 16px}
+h2{font-size:18px;margin:0 0 8px}
+.principle,.why,.card{border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin:14px 0}
+.principle{background:var(--tint)}
+.why{background:var(--tint2)}
+.card{background:var(--bg)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.grid .card{margin:0}
+code{background:var(--tint);padding:1px 5px;border-radius:4px}
+dt{font-weight:600;margin-top:8px}
+dd{margin:2px 0 0 0;color:var(--muted)}
+footer{color:var(--muted);font-size:14px;margin-top:20px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">Droit Vivant · Cyber / données personnelles · 2 janvier 2027</div>
+<h1>Basware : quand votre logiciel de factures se fait pirater, qui doit prévenir la CNIL ? Le Figaro, Loxam et 6 500 clients dans la même chaîne</h1>
+<div class="principle"><strong>Principe-clé :</strong> quand un prestataire subit une violation de données, il doit alerter ses clients « dans les meilleurs délais » ; ce sont ensuite les clients, responsables de traitement, qui notifient l'autorité de contrôle dans les 72 heures suivant leur prise de connaissance, si possible.</div>
+<div class="grid">
+<div class="card">
+<h2>Textes de référence</h2>
+<div class="ref"><ul>
+<li>RGPD, <code>art. 33 § 1</code> : le responsable de traitement notifie la violation à l'autorité, si possible sous 72 heures, sauf risque peu probable pour les personnes.</li>
+<li>RGPD, <code>art. 33 § 2</code> : le sous-traitant notifie au responsable de traitement toute violation, dans les meilleurs délais.</li>
+<li>RGPD, <code>art. 33 § 4</code> : l'information peut être fournie par étapes.</li>
+<li>RGPD, <code>art. 34 § 1</code> : information des personnes si le risque est élevé.</li>
+<li>RGPD, <code>art. 28 § 3 f)</code> : le sous-traitant aide le responsable à respecter les articles 32 à 36.</li>
+</ul></div>
+</div>
+<div class="card case">
+<h2>L'affaire</h2>
+<p>Basware, éditeur finlandais de traitement de factures qui revendique <b>plus de 6 500 clients</b>, a subi une cyberattaque. Selon la presse, l'intrusion a débuté <b>à partir du 15 décembre 2026</b> (date donnée par Europabank ; 18 décembre selon un autre client) et a été détectée le <b>21 décembre</b>. Des clients ont été informés entre le 21 et le 23 décembre : <b>Ramirent (groupe Loxam)</b>, <b>Europabank</b> (environ <b>20 000 clients</b> dont les données auraient été consultées, sans confirmation d'exfiltration) et <b>Bemove</b> (filiale du groupe Figaro), qui évoque des factures et coordonnées bancaires potentiellement exposées. Basware n'a pas fait de déclaration publique relevée ici.</p>
+</div>
+</div>
+<div class="why">
+<h2>Pourquoi c'est important</h2>
+<p>Une seule compromission chez un éditeur déclenche des dizaines d'obligations distinctes chez ses clients, chacun avec sa propre horloge de 72 heures. Le vrai risque n'est pas que la fuite : ce sont les fausses factures et changements de RIB qui suivent. Et avec la loi Résilience (transposition de NIS 2) promulguée fin décembre, la maîtrise des fournisseurs devient une obligation de sécurité à part entière.</p>
+</div>
+<div class="card full">
+<h2>Mini-glossaire</h2>
+<dl class="glossary">
+<dt>Responsable de traitement</dt><dd>Celui qui décide des finalités et des moyens du traitement ; il porte la notification à la CNIL et l'information des personnes.</dd>
+<dt>Sous-traitant</dt><dd>Celui qui traite des données pour le compte du responsable ; il doit l'alerter et l'aider, sans notifier à sa place sauf accord.</dd>
+<dt>Attaque sur la chaîne d'approvisionnement</dt><dd>Compromission d'un fournisseur pour atteindre ses nombreux clients (supply chain).</dd>
+<dt>Notification échelonnée</dt><dd>Possibilité de transmettre l'information par étapes quand elle n'est pas complète (art. 33 § 4).</dd>
+</dl>
+</div>
+<footer>Source principale : <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article33">CNIL — RGPD, chapitre IV (art. 33)</a> ; faits : presse (RTBF, Leto). Contenu pédagogique ; ne constitue pas un conseil juridique personnalisé.</footer>
+</div>
+</body>
+</html>
